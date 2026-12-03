@@ -1,6 +1,11 @@
 # [readme-manager](https://code.eutychia.org/kay/readme-manager)
 helps manage and harmonise READMEs in many repositories with template files available on [deno.land/x/readme_manager](https://deno.land/x/readme_manager)
 
+![Deno](https://img.shields.io/badge/Deno-000000?style=flat-square&logo=deno&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+[![License](https://img.shields.io/badge/license-CNPLv7%2B-blue?style=flat-square)](https://github.com/jukefr/readme-manager/blob/main/LICENSE.CNPLv7%2B.md)
+[![Ko-fi](https://img.shields.io/badge/Ko--fi-Support-FF5E5B?style=flat-square&logo=ko-fi&logoColor=white)](https://ko-fi.com/cmoswipe)
+
 Define a template directory and write a README template for your
 project then compile it into a proper README.
 
